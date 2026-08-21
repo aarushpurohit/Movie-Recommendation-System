@@ -32,7 +32,7 @@ def get_recommendations(title, cosine_sim=cosine_sim):
 def fetch_poster(movie_id):
 
     # Put your NEW TMDB API key here
-    api_key = "2bfe64dd9327364c5da6b5e3b37ef44e"
+    api_key = st.secrets["TMDB_API_KEY"]
 
     url = f"https://api.themoviedb.org/3/movie/{movie_id}"
 
